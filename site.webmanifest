@@ -1,10 +1,10 @@
 {
-  "name": "BioRascunho | Marcela Ogioni",
+  "name": "BioRascunho — Portfólio profissional",
   "short_name": "BioRascunho",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#f1efdf",
-  "theme_color": "#eef0df",
+  "background_color": "#f8f7f2",
+  "theme_color": "#345743",
   "lang": "pt-BR",
-  "description": "Portfólio de Biologia, educação e divulgação científica de Marcela Ogioni."
+  "description": "Portfólio de Ciências Biológicas, avaliação e produção educacional."
 }
