@@ -3,7 +3,7 @@
 Portfólio profissional de Ciências Biológicas, avaliação educacional, materiais didáticos, divulgação científica e revisão.
 
 - [Início](https://marcelaogioniifes-ops.github.io/)
-- [Questões autorais — prévias](https://marcelaogioniifes-ops.github.io/enem-biologia/questoes-autorais.html)
+- [Questões autorais — amostras completas](https://marcelaogioniifes-ops.github.io/enem-biologia/questoes-autorais.html)
 - [Materiais didáticos](https://marcelaogioniifes-ops.github.io/materiais-autorais/)
 - [Divulgação e revisão](https://marcelaogioniifes-ops.github.io/leituras/)
 - [Projetos acadêmicos](https://marcelaogioniifes-ops.github.io/projetos/)
